@@ -1,0 +1,3 @@
+name: Clean
+
+on: workflow_dispatch

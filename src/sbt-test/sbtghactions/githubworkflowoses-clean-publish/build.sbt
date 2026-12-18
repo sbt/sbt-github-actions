@@ -3,6 +3,7 @@ version := "0.0.1"
 
 ThisBuild / crossScalaVersions := Seq("2.13.10", "2.12.17")
 ThisBuild / scalaVersion := crossScalaVersions.value.head
+ThisBuild / githubWorkflowIncludeClean := true
 ThisBuild / githubWorkflowOSes := Seq("windows-latest")
 
 TaskKey[Unit]("patchIfSbt2") := {
